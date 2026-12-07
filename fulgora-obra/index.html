@@ -635,10 +635,10 @@ section{position:relative}
             <div class="pc"><small>Por ejercer</small><b class="num">$${P(p.por_ejercer)}</b>${p.por_ejercer_especie ? `<span class="esp num">Efectivo $${P(p.por_ejercer - p.por_ejercer_especie)}</span><span class="esp num">En especie (lotes) $${P(p.por_ejercer_especie)}</span>` : ''}</div>
             <div class="pc"><small>Cierre estimado</small><b class="num">$${P(p.costo_final)}</b><small class="num v-${estado(p.desviacion_pct, U, p.pendiente)}">${p.desviacion >= 0 ? '+' : menos}$${P(Math.abs(p.desviacion))}</small></div>
           </div>
-          <h4>Por qué se mueve</h4>
-          <div class="lectura">${p.explicacion ? `<p><b>${esc(p.explicacion)}</b></p>` : ''}${p.nota ? `<p>${esc(p.nota)}</p>` : '<p>Sin desviación contra la base.</p>'}</div>
-          <h4>Cuándo se ejerce lo que falta</h4>
-          <div class="det-meses">${meses}</div>
+          ${Math.abs(p.desviacion) >= 1 ? `<h4>Por qué se mueve</h4>
+          <div class="lectura">${p.explicacion ? `<p><b>${esc(p.explicacion)}</b></p>` : ''}${p.nota ? `<p>${esc(p.nota)}</p>` : '<p>Sin desviación contra la base.</p>'}</div>` : ''}
+          ${p.por_ejercer >= 0.5 ? `<h4>Cuándo se ejerce lo que falta</h4>
+          <div class="det-meses">${meses}</div>` : ''}
           <h4>Contratos</h4>
           ${contratos}
         </div>
