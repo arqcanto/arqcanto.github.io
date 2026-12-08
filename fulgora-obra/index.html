@@ -773,6 +773,17 @@ section{position:relative}
   if (true) local();
   else fetch('cifras.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(pintar).catch(local);
 })();
+/* doble clic en cualquier parte (salvo en lo que se toca: partidas, botones, enlaces): entra o sale de pantalla completa (Jorge, 7-dic-2026) */
+document.addEventListener('dblclick', e => {
+  if (e.target.closest('summary, button, a, input, select, textarea, label')) return;
+  const d = document, el = d.documentElement;
+  const dentro = d.fullscreenElement || d.webkitFullscreenElement;
+  const pedir = el.requestFullscreen || el.webkitRequestFullscreen;
+  const salir = d.exitFullscreen || d.webkitExitFullscreen;
+  if (!pedir) return;
+  try { const r = dentro ? salir.call(d) : pedir.call(el); if (r && r.catch) r.catch(() => {}); } catch (_) {}
+  const s = window.getSelection && window.getSelection(); if (s) s.removeAllRanges();
+});
 </script>
 </body>
 </html>
