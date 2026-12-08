@@ -398,12 +398,6 @@ section{position:relative}
 .top-pe .lista .k{width:28px;height:28px;border-radius:var(--r-redondo);background:var(--hundido);color:var(--gris);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .top-pe .lista small{display:block;font-size:13px;color:var(--gris);font-weight:500}
 
-/* Aviso si el navegador no deja leer cifras.json (archivo abierto con doble clic) */
-.carga{max-width:640px;margin:0 auto;padding:28px;text-align:left}
-.carga p{color:var(--gris);margin-top:8px}
-.carga label{display:inline-flex;align-items:center;height:48px;padding:0 20px;margin-top:18px;border-radius:var(--r-redondo);background:var(--carbon);color:#fff;font-weight:700;cursor:pointer}
-.carga input{position:absolute;opacity:0;width:1px;height:1px}
-
 /* Teléfono: lo nuevo */
 @media (max-width:860px){
   .cabeza.con-sello{grid-template-columns:1fr}
@@ -467,14 +461,6 @@ section{position:relative}
 <div class="velo oculto" id="velo" aria-hidden="true"></div>
 
 <main id="main">
-  <section class="lamina" id="sin-cifras" hidden>
-    <div class="caja"><div class="soft carga">
-      <h2 class="h3">Esta es la copia de trabajo<b>.</b></h2>
-      <p>Se abrió sin sus cifras. La presentación completa, que abre en cualquier computadora o teléfono, está publicada aquí:</p>
-      <label><a href="https://arqcanto.github.io/fulgora-obra/" style="color:inherit;text-decoration:none">Abrir la presentación</a><input type="file" id="archivo" accept=".json,application/json" hidden></label>
-    </div></div>
-  </section>
-
   <!-- Lámina 2 · La cifra -->
   <section class="lamina" id="resumen" data-sec="resumen" aria-labelledby="t-resumen">
     <div class="caja">
@@ -575,7 +561,6 @@ section{position:relative}
   };
 
   const pintar = D => {
-    $('sin-cifras').hidden = true;
     document.body.classList.toggle('sin-sello', !D.preliminar);
     const U = D.umbral_en_linea_pct ?? 2;
     const PS = D.partidas;
@@ -764,11 +749,7 @@ section{position:relative}
      cifras.js (la misma información, que armar_cifras.py escribe junto con el JSON); si tampoco está, se elige a mano */
   const local = () => {
     if (window.CIFRAS) return pintar(window.CIFRAS);
-    $('sin-cifras').hidden = false;
-    $('archivo').addEventListener('change', e => {
-      const f = e.target.files[0]; if (!f) return;
-      f.text().then(t => pintar(JSON.parse(t)));
-    });
+    location.replace('https://arqcanto.github.io/fulgora-obra/');   // copia sin sus cifras: va a la publicada
   };
   if (true) local();
   else fetch('cifras.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(pintar).catch(local);
