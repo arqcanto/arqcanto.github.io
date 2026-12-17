@@ -1,19 +1,7 @@
 <!doctype html>
-<html lang="es-MX">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
-<title>Marenta · Dónde estamos y qué sigue</title>
-<meta name="description" content="Comité de Vigilancia Marenta: la basura, la caja y la cuota 2027, explicadas paso a paso.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E1124" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Marenta · Dónde estamos y qué sigue">
-<meta property="og:description" content="Comité de Vigilancia Marenta">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Overpass:wght@600;800&display=swap" rel="stylesheet">
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marenta · Cómo nos ponemos al día</title><meta name="description" content="Propuesta para los vecinos de Marenta: qué hay que pagar, de dónde sale el dinero y cómo queda 2027."><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#F8FAFC">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Overpass:wght@600;800&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:"Punto medio";src:local("Helvetica Neue"),local("Helvetica"),local("Arial"),local("Roboto"),local("Segoe UI");unicode-range:U+00B7}
 /* «Casa cálida»: campo claro, superficies blancas con sombra en lugar de borde.
@@ -58,33 +46,7 @@
   --ease:cubic-bezier(.16,1,.3,1);
   --letra:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --rotulo:"Punto medio","Overpass","Inter",system-ui,sans-serif;
-  color-scheme:light dark;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --fondo:#0E1124;
-    --hundido:#181C35;
-    --superficie:#1A1E3B;
-    --linea:#2B3052;
-    --tinta:#F1EFF5;
-    --gris:#B7B0A8;
-    --placa:#262E7E;
-    --placa-suave:#C9D0F2;
-    --azul-tinte:#1E2758;
-    --azul-texto:#8FA7FF;
-    --trazo:#8FA7FF;
-    --trazo-tinte:rgb(143 167 255 / .14);
-    --ok:#5FD4A4;
-    --peligro:#FF8FA9;
-    --peligro-relleno:#E4557A;
-    --aviso:#F2A766;
-    --lila:#B49BF5;
-    --hoy-c:#4E5474;
-    --sombra:0 1px 2px rgb(0 0 0 / .3),0 12px 26px -12px rgb(0 0 0 / .6);
-    --sombra-chica:0 1px 2px rgb(0 0 0 / .3),0 8px 18px -10px rgb(0 0 0 / .6);
-    --sombra-placa:0 2px 4px rgb(0 0 0 / .35),0 22px 44px -20px rgb(0 0 0 / .75);
-    --sombra-menu:0 4px 10px rgb(0 0 0 / .35),0 20px 36px -14px rgb(0 0 0 / .7);
-  }
+  color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-color:var(--trazo) var(--fondo)}
@@ -426,687 +388,136 @@ h2.frase{font-size:clamp(1.9rem,7.4vw,3.25rem);line-height:1.12;max-width:20ch;m
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .paso:not(.activo) .tarjeta{opacity:1}
 }
-</style>
-</head>
-<body>
-<a class="sr" href="#deuda">Ir al contenido</a>
 
-<header class="cabecera oculta" id="cabecera" aria-label="Dónde vas">
-  <div class="placa">
-    <span class="cab-nombre">Marenta</span>
-    <span class="cab-sep" aria-hidden="true"></span>
-    <span class="cab-parte" id="cab-parte"><span><span class="n" id="cab-n" hidden></span><span id="cab-t">Dónde estamos</span></span></span>
-    <span class="cab-lam"><span id="cab-lam">2</span> <small id="cab-total">de 24</small></span>
-  </div>
-</header>
-
-<main>
-
-<!-- 1 -->
-<section class="lamina" id="portada" data-lamina="1" data-parte="0" aria-label="Portada">
-  <div class="col">
-    <div class="placa portada-placa">
-      <span class="chico">Condominio</span>
-      <h1>Marenta</h1>
-    </div>
-    <span class="portada-tema">Dónde estamos y qué sigue</span>
-    <div class="portada-pie">
-      <b>Comité de Vigilancia Marenta</b>
-      <span>Cholul, Mérida · <span data-cifra="fecha" data-fmt="texto"></span></span>
-    </div>
-    <a class="baja-ya" href="#deuda">
-      <span>Desliza para leer</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg>
-    </a>
-  </div>
-</section>
-
-<!-- 2 -->
-<section class="lamina" id="deuda" data-lamina="2" data-parte="d">
-  <div class="col ancho dos">
-    <div>
-      <h2>El condominio debe más de</h2>
-      <span class="cifra falta" data-cifra="deuda_proveedores_piso"></span>
-      <table class="tabla desglose">
-        <thead><tr><th scope="col">De dónde sale</th><th scope="col" class="m">Monto</th></tr></thead>
-        <tbody>
-          <tr><td>Basura: <span data-cifra="meses_sin_pago_total" data-fmt="num"></span> meses de Sana</td><td class="m" data-cifra="deuda_sana"></td></tr>
-          <tr><td>Vigilancia: <span data-cifra="vigilancia_meses_n" data-fmt="num"></span> meses y parte de noviembre</td><td class="m" data-cifra="vigilancia_vencida"></td></tr>
-        </tbody>
-        <tfoot><tr><td>Total</td><td class="m" data-cifra="deuda_total_exacta"></td></tr></tfoot>
-      </table>
-      <p class="lead caja-cero">La caja está en cero.</p>
-    </div>
-    <nav class="placa directorio" aria-labelledby="directorio-t">
-      <h3 id="directorio-t">3 problemas y una propuesta</h3>
-      <ol>
-        <li><a href="#que-paso"><span class="escudo">1</span><span class="destino">La basura</span><svg class="hacia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg></a></li>
-        <li><a href="#caja"><span class="escudo">2</span><span class="destino">La vigilancia y la cuota que no alcanza</span><svg class="hacia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg></a></li>
-        <li><a href="#cobranza"><span class="escudo">3</span><span class="destino">La cobranza</span><svg class="hacia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg></a></li>
-        <li class="propuesta-fila"><a href="#propuesta"><span class="escudo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="destino">La propuesta</span><svg class="hacia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg></a></li>
-      </ol>
-    </nav>
-  </div>
-</section>
-
-<!-- 3 -->
-<section class="lamina" id="que-fallo" data-lamina="3" data-parte="qf">
-  <div class="col">
-    <h2>Qué falló</h2>
-    <ul class="supuestos">
-      <li>La Administración decidió dejar pasar los pagos a los proveedores y acumular los costos, en lugar de detener el gasto o avisar.</li>
-      <li>No informó que la cuota era insuficiente: financió los gastos de la privada con lo que se les debía a los proveedores.</li>
-      <li>No informó a los vecinos de la situación, y el adeudo se arrastró durante dos años.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- 4 · Problema 1 -->
-<section class="lamina" id="que-paso" data-lamina="4" data-parte="1">
-  <div class="col">
-    <h2>Sana suspendió la recolección de basura por adeudo.</h2>
-    <span class="cifra" data-cifra="deuda_sana"></span>
-    <p class="lead">es lo que Sana dice que le debemos.</p>
-    <p class="nota sup-linea">Suponemos que Sana no exigirá su saldo a los vecinos por otra vía.</p>
-  </div>
-</section>
-
-<!-- 5 -->
-<section class="lamina" id="como-llegamos" data-lamina="5" data-parte="1">
-  <div class="col ancho dos">
-    <div>
-      <h2>Cómo llegamos aquí</h2>
-      <ol class="ruta">
-        <li><span class="parada" aria-hidden="true"></span><div><h3>Lo que costaba Sana</h3><p><span data-cifra="tarifa_sana_2023"></span> al mes en 2023; subió a <span data-cifra="tarifa_sana"></span> en 2024.</p></div></li>
-        <li><span class="parada" aria-hidden="true"></span><div><h3>Los pagos se fueron atrasando</h3><p>Hasta ir unos <span data-cifra="atraso_anios_aprox" data-fmt="num"></span> años detrás: en <span data-cifra="atraso_ejemplo.pagado_en" data-fmt="texto"></span> se pagaba <span data-cifra="atraso_ejemplo.servicio" data-fmt="texto"></span>.</p></div></li>
-        <li><span class="parada" aria-hidden="true"></span><div><h3>El último mes pagado</h3><p class="mayus-ini"><span data-cifra="ultimo_mes_pagado" data-fmt="texto"></span> (según la Administración).</p></div></li>
-        <li class="hueco"><span class="parada" aria-hidden="true"></span><div><h3>Se deben <span data-cifra="meses_sin_pago_total" data-fmt="num"></span> meses</h3><p>De <span data-cifra="deuda_desde" data-fmt="texto"></span> a <span data-cifra="deuda_hasta" data-fmt="texto"></span>.</p></div></li>
-      </ol>
-    </div>
-    <div>
-      <figure class="grafica">
-        <div id="grafica"></div>
-        <figcaption>Meses de servicio de Sana: la franja verde es lo pagado; cada cuadro rojo, un mes que se debe.</figcaption>
-      </figure>
-      <div class="cuadre">
-        <p class="cuenta-sana"><span data-cifra="meses_sin_pago_total" data-fmt="num"></span> × <span data-cifra="tarifa_sana"></span> = <b data-cifra="deuda_sana"></b></p>
-        <p class="cuenta-sana-q">lo que reclama Sana.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 -->
-<section class="lamina" id="basura-mientras" data-lamina="6" data-parte="1">
-  <div class="col">
-    <h2>¿Y qué pasa con la basura mientras tanto?</h2>
-    <p class="lead">Terminaremos nuestra relación con Sana por no poder hacerle frente al adeudo.</p>
-    <p class="lead">Sara estableció un acuerdo con un proveedor de servicio privado, que se ha hecho cargo del servicio los últimos 3 meses. <strong>Tiene un costo de <span data-cifra="tarifa_privado"></span> MXN al mes.</strong></p>
-    <p class="lead">El servicio de recolección continuará de forma habitual, en lo que se llega a un arreglo o se formaliza la terminación del contrato con Sana.</p>
-  </div>
-</section>
-
-<!-- 7 -->
-<section class="lamina" id="ahorro" data-lamina="7" data-parte="1">
-  <div class="col">
-    <h2>Cuánto ahorramos</h2>
-    <div class="compara" id="compara">
-      <div class="renglon"><div class="rotulo"><span>Sana</span><span><span data-cifra="tarifa_sana"></span> al mes</span></div><div class="barra"><i data-ancho="tarifa_sana"></i></div></div>
-      <div class="renglon nuevo"><div class="rotulo"><span>Proveedor privado</span><span><span data-cifra="tarifa_privado"></span> al mes</span></div><div class="barra"><i data-ancho="tarifa_privado"></i></div></div>
-    </div>
-    <span class="cifra" data-cifra="ahorro_anual"></span>
-    <p class="lead">de ahorro al año.</p>
-    <p class="nota sup-linea">Supone un acuerdo de servicio de un año con el recolector privado. El recolector no es una empresa ni un proveedor formal: el precio y las condiciones pueden cambiar.</p>
-  </div>
-</section>
-
-<!-- 8 · Problema 2 -->
-<section class="lamina" id="caja" data-lamina="8" data-parte="2">
-  <div class="col">
-    <span class="cifra cifra-mayor falta" data-cifra="vigilancia_vencida"></span>
-    <h2 class="bajo-cifra">Debemos <span data-cifra="vigilancia_meses_n" data-fmt="num"></span> meses de vigilancia y parte de noviembre, y la caja está en cero</h2>
-  </div>
-</section>
-
-<!-- 9 -->
-<section class="lamina" id="por-que" data-lamina="9" data-parte="2">
-  <div class="col ancho dos">
-    <div>
-      <h2>Por qué estamos aquí</h2>
-      <p class="lead">Se deben <strong data-cifra="vigilancia_meses_vencidos" data-fmt="texto"></strong> de vigilancia, y <strong data-cifra="vigilancia_parcial_nov"></strong> para terminar de pagar noviembre:</p>
-      <div class="cuadre">
-        <p class="cuenta-sana"><span data-cifra="vigilancia_meses_n" data-fmt="num"></span> × <span data-cifra="vigilancia_mensual"></span> + <span data-cifra="vigilancia_parcial_nov"></span> = <b data-cifra="vigilancia_vencida"></b></p>
-      </div>
-    </div>
-    <div>
-      <p class="lead">El origen: la cuota actual no alcanza. En 2026 cobramos en promedio <strong data-cifra="cobrado_2026_mensual"></strong> al mes y gastamos <strong data-cifra="gasto_2026_mensual"></strong>: faltaron <strong class="falta" data-cifra="faltan_mes"></strong> cada mes.</p>
-      <div class="compara" aria-hidden="true">
-        <div class="renglon"><div class="rotulo"><span>Lo que gastamos al mes</span></div><div class="barra"><i data-ancho="gasto_2026_mensual"></i></div></div>
-        <div class="renglon nuevo"><div class="rotulo"><span>Lo que cobramos al mes</span><span class="falta">faltan <span data-cifra="faltan_mes"></span></span></div><div class="barra con-hueco"><i data-ancho="cobrado_2026_mensual"></i><b class="hueco-barra"></b></div></div>
-      </div>
-      <p class="nota">Aunque todos pagaran, la cuota da <span data-cifra="ingreso_mensual"></span> al mes, menos de lo que pagamos. En 2027 el gasto baja un poco (<span data-cifra="pct_total" data-fmt="pct"></span>), pero sigue arriba de lo que da la cuota.</p>
-      <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- 10 · Problema 3 -->
-<section class="lamina" id="cobranza" data-lamina="10" data-parte="3">
-  <div class="col">
-    <h2>A la privada también le deben cuotas</h2>
-    <p class="lead">Hoy se le deben a la privada <strong data-cifra="por_cobrar"></strong> en cuotas.</p>
-    <p class="lead">El problema es cobrarlas en tiempo y forma. Hoy <span data-cifra="casas_en_cobranza" data-fmt="num"></span> casa tiene un adeudo en proceso de cobranza.</p>
-    <p class="etq vias">La deuda vieja se atiende por dos vías:</p>
-    <ol class="ruta numerada">
-      <li><span class="parada">1</span><div><h3>El trato directo</h3><p>Con la multa del reglamento, de hasta <span data-cifra="multa_tope"></span>, notificada por escrito.</p><p class="art">Art. 108 b de los estatutos.</p></div></li>
-      <li><span class="parada">2</span><div><h3>La vía legal</h3><p>Con la demanda, para recuperar lo que se debe.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<!-- 11 · La propuesta -->
-<section class="lamina" id="administracion" data-lamina="11" data-parte="ad">
-  <div class="col">
-    <h2>Lo que está haciendo la Administración</h2>
-    <ul class="supuestos">
-      <li>Puso a disposición toda la información y colaboró para preparar este plan de respuesta.</li>
-      <li>Estableció un acuerdo con un proveedor privado para que el servicio de basura no se interrumpiera, y cubrió la transición con su propio personal, sin costo para la privada, mientras arrancaba el proveedor.</li>
-      <li>Tomó la responsabilidad de tramitar el cierre del contrato con Sana.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- 12 -->
-<section class="lamina" id="propuesta" data-lamina="12" data-parte="pa">
-  <div class="col">
-    <h2>Lo que proponemos</h2>
-    <ul class="tareas">
-      <li>
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h11l6 6v18H8z"/><path d="M19 4v6h6"/><path d="M12 16h9M12 21h9"/></svg>
-        <div><h3>No continuar con Sana</h3><p>La basura sigue con el proveedor privado, a <span data-cifra="tarifa_privado"></span> al mes.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22"/><path d="M9 27h14"/><path d="M6 10h20"/><path d="M6 10l-3.5 8a3.5 3.5 0 0 0 7 0z"/><path d="M26 10l-3.5 8a3.5 3.5 0 0 0 7 0z"/></svg>
-        <div><h3>Contratar a un abogado para la cobranza</h3><p>Para llevar la demanda y recuperar lo que se le debe a la privada.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4h8v5c0 2-2 3-2 5v2h-4v-2c0-2-2-3-2-5z"/><path d="M6 16h20v5H6z"/><path d="M8 26h16"/></svg>
-        <div><h3>Registrar ante notario el acta de la Asamblea de 2027</h3><p>Sus <span data-cifra="notario_reserva"></span> se reservan desde ya, en el cierre de 2026.</p></div>
-      </li>
-      <li>
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="2"/><path d="M4 13h24"/><path d="M9 19h5"/></svg>
-        <div><h3>Cobrar una cuota extraordinaria para pagar los adeudos con la empresa de seguridad</h3><p><strong data-cifra="extraordinaria"></strong> por casa, a más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span>. <a href="#cierre-2026">De dónde sale</a></p></div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- 13 -->
-<section class="lamina" id="cierre-2026" data-lamina="13" data-parte="pe">
-  <div class="col">
-    <h2>De dónde salen los <span data-cifra="extraordinaria"></span></h2>
-    <table class="tabla" id="tabla-cierre">
-      <thead><tr><th scope="col">Concepto</th><th scope="col" class="m">Monto</th></tr></thead>
-      <tbody></tbody>
-      <tfoot><tr><td>Faltan al 31 de diciembre</td><td class="m" data-cifra="faltante" data-fmt="signo2"></td></tr></tfoot>
-    </table>
-    <p class="nota pie-tabla">Somos <span data-cifra="casas" data-fmt="num"></span> casas. En diciembre pagan <span data-cifra="casas_diciembre" data-fmt="num"></span> porque <span data-cifra="casas_adelantadas" data-fmt="num"></span> ya pagaron por adelantado.</p>
-  </div>
-</section>
-
-<!-- 14 -->
-<section class="lamina" id="como-cubrimos" data-lamina="14" data-parte="pe">
-  <div class="col">
-    <h2>Cómo lo cubrimos</h2>
-    <p class="lead">Con una cuota extraordinaria. La establece Sara como Administradora y la Asamblea la confirma el <span data-cifra="asamblea_fecha" data-fmt="texto"></span>. Después, se paga en un solo pago:</p>
-    <div class="panel pago">
-      <span class="cifra" data-cifra="extraordinaria"></span>
-      <span class="etq">por casa, a más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span></span>
-    </div>
-    <p class="nota">Somos <span data-cifra="casas" data-fmt="num"></span> casas: se reparte entre <span data-cifra="casas_extraordinaria" data-fmt="num"></span> porque <span data-cifra="casas_en_cobranza" data-fmt="num"></span> casa tiene un adeudo en cobranza. La misma fecha límite vale para ponerse al corriente.</p>
-    <p class="nota">La demanda del proceso de cobranza sirve para recuperar lo que se debe. Lo que se recupere regresa a la caja y puede reducir futuras cuotas extraordinarias: es una inversión.</p>
-    <p class="art">Art. 49 b de los estatutos.</p>
-  </div>
-</section>
-
-<!-- 15 -->
-<section class="lamina" id="para-que-no" data-lamina="15" data-parte="pc">
-  <div class="col">
-    <h2 class="frase">Para que esto no vuelva a ocurrir, hay que ajustar la cuota para cubrir cada mes nuestros compromisos</h2>
-  </div>
-</section>
-
-<!-- 16 -->
-<section class="lamina" id="supuestos" data-lamina="16" data-parte="pc">
-  <div class="col">
-    <h2>Sobre qué supuestos</h2>
-    <div class="placa principal">
-      <h3>No continuamos con Sana ni hay arreglo con ellos.</h3>
-      <p>La basura es el proveedor privado a <span data-cifra="tarifa_privado"></span> al mes, y el adeudo con Sana no entra en estas cifras.</p>
-    </div>
-    <ul class="supuestos">
-      <li>Vigilancia <span data-cifra="supuesto_vigilancia_pct" data-fmt="pct"></span> desde marzo de 2027.</li>
-      <li>El <span data-cifra="mora_pct" data-fmt="pctsimple"></span> de las cuotas no se alcanza a cobrar en el año.</li>
-      <li>Mantenimiento recurrente de <span data-cifra="conceptos_2027.@Mantenimiento.mensual_2027"></span> al mes; el portón y las luminarias van al fondo de reserva.</li>
-      <li>Sin aguinaldo de vigilancia.</li>
-      <li>Suponemos que Sana no exigirá su saldo a los vecinos por otra vía.</li>
-      <li>El ahorro de <span data-cifra="ahorro_anual"></span> supone un acuerdo de servicio de un año con el recolector privado. El recolector no es una empresa ni un proveedor formal: el precio y las condiciones pueden cambiar.</li>
-      <li>La app de administración opera desde diciembre de 2026 y cobra <span data-cifra="app_mensual"></span> al mes desde noviembre de 2027.</li>
-      <li>La cuota 2027 no incluye contador, la constitución de la figura legal ni IVA. Si la Asamblea los aprueba, la cuota cambia.</li>
-    </ul>
-    <p class="remate">Si cambia alguno de estos supuestos, cambia la cuota.</p>
-  </div>
-</section>
-
-<!-- 17 a 22 · escena fija -->
-<section class="parte3" id="cuota-2027" aria-label="La cuota 2027, paso a paso">
-  <div class="escena" id="escena" aria-hidden="true">
-    <div class="tablero">
-      <div class="carril" id="carril">
-        <i class="seg s0"></i><i class="seg s1"></i><i class="seg s2"></i><i class="seg s3"></i>
-        <span class="marca-hoy"><span>hoy</span></span>
-      </div>
-      <div class="derecha">
-        <div class="lectura">
-          <span class="valor" id="lectura-valor"></span>
-          <span class="pila"><span class="que" id="lectura-que"></span>
-          <span class="que hoy">hoy <span data-cifra="cuota_actual"></span></span></span>
-        </div>
-        <ul class="claves" id="claves">
-          <li data-k="0"><i style="background:var(--hoy-c)"></i>Cuota de hoy</li>
-          <li data-k="1"><i style="background:var(--azul)"></i>Lo que cuesta 2027</li>
-          <li data-k="2"><i class="k2"></i>Cuotas que no se cobran</li>
-          <li data-k="3"><i class="k3" style="background:var(--lila)"></i>Fondo de reserva</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <div class="pasos">
-    <article class="paso" id="paso-1" data-lamina="17" data-parte="pc" data-nivel="0" data-que="la cuota de hoy">
-      <div class="tarjeta">
-        <h2><span class="num">1</span><span>La cuota actual no alcanza</span></h2>
-        <p class="lead">Lo vimos en <a href="#por-que">Por qué estamos aquí</a>: con la cuota de hoy no se cubre lo que gastamos cada mes.</p>
-      </div>
-    </article>
-
-    <article class="paso" id="paso-2" data-lamina="18" data-parte="pc" data-nivel="0" data-que="la cuota de hoy">
-      <div class="tarjeta">
-        <h2><span class="num">2</span><span>Qué sube y qué baja</span></h2>
-        <table class="tabla" id="tabla-conceptos">
-          <thead><tr><th scope="col">Para 2027</th><th scope="col" class="m">Cambio</th></tr></thead>
-          <tbody></tbody>
-          <tfoot><tr><td>Total</td><td class="m" data-cifra="pct_total" data-fmt="pct"></td></tr></tfoot>
-        </table>
-        <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-      </div>
-    </article>
-
-    <article class="paso" id="paso-3" data-lamina="19" data-parte="pc" data-nivel="1" data-que="si todos pagan">
-      <div class="tarjeta">
-        <h2><span class="num">3</span><span>La cuota 2027, si todos pagan</span></h2>
-        <span class="cifra" data-cifra="cuota_sin_mora"></span>
-        <p class="lead">al mes por casa.</p>
-        <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-      </div>
-    </article>
-
-    <article class="paso" id="paso-4" data-lamina="20" data-parte="pc" data-nivel="2" data-que="con las cuotas que no se cobran">
-      <div class="tarjeta">
-        <h2><span class="num">4</span><span>No todo se cobra a tiempo</span></h2>
-        <p class="lead">Si el <span data-cifra="mora_pct" data-fmt="pctsimple"></span> de las cuotas no se cobra en el año, la cuota queda en:</p>
-        <span class="cifra"><span data-cifra="cuota_con_mora"></span><span class="redondeo">redondeado</span></span>
-        <p class="nota"><span data-cifra="aumento_mora" data-fmt="signo"></span> por cada casa que sí paga, contra <span data-cifra="cuota_sin_mora"></span>.</p>
-        <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-      </div>
-    </article>
-
-    <article class="paso" id="paso-5" data-lamina="21" data-parte="pc" data-nivel="3" data-que="con el fondo">
-      <div class="tarjeta">
-        <h2><span class="num">5</span><span>El fondo de reserva: <span data-cifra="fondo"></span></span></h2>
-        <p class="lead">Este año hubo dos gastos que no son del mes: el motor del portón, <span data-cifra="porton"></span>, y las luminarias, <span data-cifra="luminarias"></span>.</p>
-        <p class="nota">Sin fondo, eso se cobra en extraordinarias: unos <span data-cifra="extra_por_casa_aprox"></span> por casa al año.</p>
-        <p class="nota">Con <span data-cifra="fondo"></span> al mes se cubren, y sobran unos <span data-cifra="ahorro_fondo_aprox"></span> al año.</p>
-        <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-      </div>
-    </article>
-
-    <article class="paso" id="paso-6" data-lamina="22" data-parte="pc" data-nivel="3" data-cierre data-que="al mes por casa">
-      <div class="tarjeta cierre-tarjeta">
-        <h2><span>La cuota 2027</span></h2>
-        <span class="cifra" data-cifra="cuota_total"></span>
-        <p class="suma">al mes: <span data-cifra="cuota_con_mora"></span> de mantenimiento + <span data-cifra="fondo"></span> de fondo.</p>
-        <p class="hoy-chico">Hoy pagas <span data-cifra="cuota_actual"></span>.</p>
-        <p class="pie-sup"><a href="#supuestos">Calculado con estos supuestos</a></p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- 23 · Cierre -->
-<section class="lamina" id="hacer" data-lamina="23" data-parte="h">
-  <div class="col ancho">
-    <h2>Lo que tenemos que hacer</h2>
-    <div class="quien">
-      <article class="grupo">
-        <div class="panel plazo">
-          <span class="quien-nombre">Todos</span>
-          <span class="plazo-de">Asamblea, el</span>
-          <span class="plazo-asam" data-cifra="asamblea_fecha" data-fmt="texto"></span>
-          <span class="plazo-de">Tu pago, a más tardar el</span>
-          <span class="plazo-fecha" data-cifra="fecha_limite" data-fmt="texto"></span>
-        </div>
-        <ul class="tareas">
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="12" r="4"/><circle cx="22" cy="13" r="3"/><path d="M4 26c.8-4.5 3.5-7 7-7s6.2 2.5 7 7"/><path d="M19 20.5c.9-.4 1.9-.5 3-.5 3 0 5.2 2 6 6"/></svg>
-            <div><h3>Asiste a la Asamblea del <span data-cifra="asamblea_fecha" data-fmt="texto"></span></h3><p>Ahí se confirma la cuota extraordinaria. Para votar hay que estar al corriente (así lo marcan los estatutos).</p></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="2"/><path d="M4 13h24"/><path d="M9 19h5"/></svg>
-            <div><h3>Paga <span data-cifra="extraordinaria"></span> más lo que tengas atrasado</h3><p>En un solo pago, a más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span>, para poder hacer frente a los gastos que vienen. A esta cuenta:</p><p class="cuenta"><span class="cuenta-dato">Banco: <span data-cifra="cuenta.banco" data-fmt="texto"></span></span><span class="cuenta-dato">Titular: <span data-cifra="cuenta.titular" data-fmt="texto"></span></span><span class="cuenta-dato">Cuenta: <span class="copiable" data-cifra="cuenta.numero" data-fmt="texto"></span></span><span class="cuenta-dato">CLABE: <span class="copiable" data-cifra="cuenta.clabe" data-fmt="texto"></span></span></p></div>
-          </li>
-        </ul>
-      </article>
-      <article class="grupo">
-        <div class="placa resp">
-          <span class="quien-nombre">Sara</span>
-          <span class="resp-cargo">Administración</span>
-        </div>
-        <ul class="tareas">
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h11l6 6v18H8z"/><path d="M19 4v6h6"/><path d="M12 16h9M12 21h9"/></svg>
-            <div><h3>Tramitar por escrito la terminación del contrato con Sana</h3><p>Para no seguir acumulando deuda. Y pedirle su estado de cuenta mes por mes.</p></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="12" r="4"/><circle cx="22" cy="13" r="3"/><path d="M4 26c.8-4.5 3.5-7 7-7s6.2 2.5 7 7"/><path d="M19 20.5c.9-.4 1.9-.5 3-.5 3 0 5.2 2 6 6"/></svg>
-            <div><h3>Establecer la cuota extraordinaria y convocar a Asamblea el <span data-cifra="asamblea_fecha" data-fmt="texto"></span></h3><p>Con aviso a más tardar el <span data-cifra="aviso_asamblea_limite" data-fmt="texto"></span>. La Asamblea la confirma y aprueba el servicio de basura con el proveedor privado y la cuota 2027 con su fondo de reserva. El acta que se registra ante notario es la de la Asamblea de 2027.</p><p class="art">Art. 49 b de los estatutos.</p></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22"/><path d="M9 27h14"/><path d="M6 10h20"/><path d="M6 10l-3.5 8a3.5 3.5 0 0 0 7 0z"/><path d="M26 10l-3.5 8a3.5 3.5 0 0 0 7 0z"/></svg>
-            <div><h3>Hacer valer las multas del reglamento</h3><p>A quien acumula años de atraso, hasta <span data-cifra="multa_tope"></span>, notificada por escrito; un abono no la detiene. A quien tenga atrasos cortos, un aviso: la regla existe y se va a aplicar.</p><p class="art">Art. 108 b de los estatutos.</p></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15 16 6l11 9"/><path d="M8 13v13h16V13"/><path d="M13 19h6M13 23h6"/></svg>
-            <div><h3>Mandar a cada casa su saldo antes del <span data-cifra="fecha_limite" data-fmt="texto"></span></h3><p>Para que sepas cuánto te toca pagar.</p></div>
-          </li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 24 -->
-<section class="lamina" id="formalizar-2027" data-lamina="24" data-parte="p">
-  <div class="col">
-    <h2>Lo que falta formalizar en 2027</h2>
-    <ul class="supuestos">
-      <li>Una cuenta bancaria a nombre del condominio. Para abrirla, probablemente hay que constituir una asociación civil sin fines de lucro.</li>
-      <li>Un contador que lleve la contabilidad de la privada.</li>
-      <li>Facturar las cuotas a cada casa.</li>
-      <li>Que los proveedores nos facturen.</li>
-      <li>Revisar si las cuotas deben llevar IVA.</li>
-      <li>Una app de administración para que cada vecino consulte en línea los pagos, los gastos y su saldo.</li>
-    </ul>
-    <p class="remate">Se presentan en la Asamblea de 2027 con su costo, para someter a votación.</p>
-  </div>
-</section>
-
-<!-- 25 -->
-<section class="lamina" id="que-sigue" data-lamina="25" data-parte="4">
-  <div class="col">
-    <h2>Qué sigue</h2>
-    <ol class="ruta numerada">
-      <li><span class="parada">1</span><div><h3>Asamblea del <span data-cifra="asamblea_fecha" data-fmt="texto"></span></h3><p>Confirma la cuota extraordinaria y vota la cuota 2027. Para votar hay que estar al corriente.</p></div></li>
-      <li><span class="parada">2</span><div><h3>A más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span></h3><p>Paga la extraordinaria y ponte al corriente con tus cuotas.</p></div></li>
-      <li><span class="parada">3</span><div><h3>Negociación con Sana</h3><p>Una sola voz, por todos.</p></div></li>
-      <li class="fin"><span class="parada">$</span><div><h3>Datos para tu pago</h3><p class="cuenta"><span class="cuenta-dato">Banco: <span data-cifra="cuenta.banco" data-fmt="texto"></span></span><span class="cuenta-dato">Titular: <span data-cifra="cuenta.titular" data-fmt="texto"></span></span><span class="cuenta-dato">Cuenta: <span class="copiable" data-cifra="cuenta.numero" data-fmt="texto"></span></span><span class="cuenta-dato">CLABE: <span class="copiable" data-cifra="cuenta.clabe" data-fmt="texto"></span></span></p></div></li>
-    </ol>
-    <div class="placa firma">
-      <b>Comité de Vigilancia Marenta</b>
-      <span data-cifra="fecha" data-fmt="texto"></span>
-    </div>
-  </div>
-</section>
-
-<!-- 26 -->
-<section class="lamina" id="preguntas" data-lamina="26" data-parte="f">
-  <div class="col">
-    <h2>Preguntas frecuentes</h2>
-    <div class="faqs">
-      <details class="faq"><summary><span class="faq-n">1</span><span class="faq-q">¿Qué tengo que hacer si estoy al corriente?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Asistir a la Asamblea del <span data-cifra="asamblea_fecha" data-fmt="texto"></span> y pagar la cuota extraordinaria de <span data-cifra="extraordinaria"></span> a más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span>.</p></details>
-      <details class="faq"><summary><span class="faq-n">2</span><span class="faq-q">¿Cómo sé cuánto debo?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Sara le manda a cada casa su saldo antes del <span data-cifra="fecha_limite" data-fmt="texto"></span>.</p></details>
-      <details class="faq"><summary><span class="faq-n">3</span><span class="faq-q">¿Por qué tengo que pagar por los que no pagan?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Siempre hay una parte de las cuotas que no llega a tiempo, y a los proveedores no se les puede dejar de pagar sin que se corte el servicio para todos. Por eso la cuota considera un porcentaje extra. A cambio, proponemos en la Asamblea un interés moratorio para las casas que se atrasan, como pena por el perjuicio que causan a las demás.</p></details>
-      <details class="faq"><summary><span class="faq-n">4</span><span class="faq-q">¿Por qué se reparte entre <span data-cifra="casas_extraordinaria" data-fmt="num"></span> casas si somos <span data-cifra="casas" data-fmt="num"></span>?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Una casa tiene un adeudo en cobranza; su parte se le reclama en ese proceso.</p></details>
-      <details class="faq"><summary><span class="faq-n">5</span><span class="faq-q">¿Puedo pagar en partes?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>No: un solo pago a más tardar el <span data-cifra="fecha_limite" data-fmt="texto"></span>, porque en diciembre se paga la vigilancia vencida.</p></details>
-      <details class="faq"><summary><span class="faq-n">6</span><span class="faq-q">¿Cómo hemos pagado los servicios si la cuota de 2026 no alcanzaba?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Se fueron dejando pagos pendientes a los proveedores. Por eso hoy la privada debe más de <span data-cifra="deuda_proveedores_piso"></span> (basura y vigilancia).</p></details>
-      <details class="faq"><summary><span class="faq-n">7</span><span class="faq-q">¿No es mucho <span data-cifra="cuota_total"></span> para una privada sin amenidades?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>La cuota no sube desde julio de 2025 y ya no alcanza para los gastos de la privada; la vigilancia sola es más de la mitad.</p></details>
-      <details class="faq"><summary><span class="faq-n">8</span><span class="faq-q">¿Qué pasa si no hay fondo de reserva?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Cada imprevisto (el portón, las bombas de riego, que se han tenido que cambiar cada año) tendría que esperar a una junta y a que todos paguen. Con el fondo se atiende rápido.</p></details>
-      <details class="faq"><summary><span class="faq-n">9</span><span class="faq-q">¿Qué pasa si queremos cambiar algún proveedor?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Se puede, siempre que quede dentro del presupuesto del año, para no subir la cuota.</p></details>
-      <details class="faq"><summary><span class="faq-n">10</span><span class="faq-q">¿Vamos a pagarle a Sana los <span data-cifra="deuda_sana"></span>?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Esta cuota no lo incluye. Cuando Sana nos busque, la Asamblea decide. Mientras, nadie la contacta por su cuenta.</p></details>
-      <details class="faq"><summary><span class="faq-n">11</span><span class="faq-q">¿Es confiable el proveedor de basura?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Es para ganar tiempo; cada pago lleva recibo firmado y después se decide si se queda.</p></details>
-      <details class="faq"><summary><span class="faq-n">12</span><span class="faq-q">¿Por qué una demanda?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Para recuperar lo que se debe, sin nombrar a nadie. Lo que se recupere regresa a la caja y puede bajar futuras cuotas extraordinarias.</p></details>
-      <details class="faq"><summary><span class="faq-n">13</span><span class="faq-q">¿Por qué hay que registrar ante notario el acta de la Asamblea de 2027 (protocolizarla)?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>La ley pide una Asamblea al año, y el registro le da la formalidad necesaria para cobrar por la vía legal. Además, hoy la privada opera con acuerdos que no están en los estatutos (la cuota, el servicio de basura, el comité); hay que ponerlos por escrito, fijar un interés por atraso y preparar la cuenta bancaria propia del condominio.</p></details>
-      <details class="faq"><summary><span class="faq-n">14</span><span class="faq-q">¿En qué nos ayuda una cuenta bancaria propia del condominio?</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h10"/><path class="chev-v" d="M10 5v10"/></svg></summary><p>Hoy las cuotas se reciben, con toda confianza, en la cuenta personal de la Administradora, que también tiene movimientos ajenos a la privada. Una cuenta a nombre del condominio da independencia y transparencia. Para abrirla, probablemente hay que constituir una asociación civil sin fines de lucro que lleve su propia contabilidad; se presenta en la Asamblea de 2027.</p></details>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<script type="application/json" id="cifras">{"fecha":"21 de noviembre de 2026","deuda_sana":144900,"tarifa_sana":6900,"tarifa_privado":3000,"ahorro_anual":46800,"pago_parcial":6000,"tarifa_sana_2023":6000,"meses_sin_pago_total":21,"ultimo_mes_pagado":"enero de 2025","deuda_desde":"febrero de 2025","deuda_hasta":"octubre de 2026","ultimo_mes_con_recibo":"septiembre de 2024","atraso_ejemplo":{"pagado_en":"julio de 2026","servicio":"septiembre de 2024"},"atraso_anios_aprox":2,"recibos_sana":[{"servicio":"2023-04","tarifa":6000,"meses":1,"total":6000,"pagado":"2025-01-16"},{"servicio":"2023-04","tarifa":6000,"meses":1,"total":6000,"pagado":"2025-04-09"},{"servicio":"2023-06","tarifa":6000,"meses":1,"total":6000,"pagado":"2025-04-14"},{"servicio":"2023-07","tarifa":6000,"meses":1,"total":6000,"pagado":"2025-05-30"},{"servicio":"2023-10","tarifa":6000,"meses":1,"total":6000,"pagado":"2025-09-22"},{"servicio":"2024-02","tarifa":6000,"meses":1,"total":6000,"pagado":"2026-02-01"},{"servicio":"2024-05","tarifa":6900,"meses":1,"total":6900,"pagado":"2026-06-04"},{"servicio":"2024-06","tarifa":6900,"meses":1,"total":6900,"pagado":"2026-06-16"},{"servicio":"2024-07","tarifa":6900,"meses":2,"total":13800,"pagado":"2026-06-24"},{"servicio":"2024-09","tarifa":6900,"meses":1,"total":6900,"pagado":"2026-07-14"}],"vigilancia_vencida":61460,"vigilancia_mensual":27830,"vigilancia_meses_vencidos":"septiembre y octubre de 2026","vigilancia_meses_n":2,"vigilancia_meses_monto":55660,"vigilancia_parcial_nov":5800,"deuda_total_exacta":206360,"cierre_2026":[{"concepto":"Noviembre: falta de limpieza","monto":-800.0},{"concepto":"Diciembre: cuotas (26 casas) y atrasos por cobrar","monto":45580.5},{"concepto":"Diciembre: operación (vigilancia del mes, basura, jardín, administración, limpieza, servicios)","monto":-44390.0},{"concepto":"Vigilancia vencida (septiembre, octubre y parte de noviembre)","monto":-61460},{"concepto":"Inicio del proceso de cobranza (demanda)","monto":-6000.0},{"concepto":"Reserva para registrar ante notario el acta de la Asamblea de 2027","monto":-14000.0}],"faltante":-81069.5,"casas_extraordinaria":30,"extraordinaria":2710,"fecha_limite":"10 de diciembre","casas":31,"cuota_actual":1447,"ingreso_mensual":44857,"gasto_2026_mensual":51631,"cobrado_2026_mensual":44951,"faltan_mes":6680,"conceptos_2027":[{"concepto":"Vigilancia","mensual_2026":27386.6,"mensual_2027":30149.17,"pct":10.1},{"concepto":"Basura","mensual_2026":8718.18,"mensual_2027":3000.0,"pct":-65.6},{"concepto":"Jardinería","mensual_2026":5058.62,"mensual_2027":5200.0,"pct":2.8},{"concepto":"Administración","mensual_2026":4000.0,"mensual_2027":4000.0,"pct":0.0},{"concepto":"Limpieza","mensual_2026":2495.45,"mensual_2027":3300.0,"pct":32.2},{"concepto":"Mantenimiento","mensual_2026":3077.42,"mensual_2027":3000.0,"pct":-2.5},{"concepto":"Consumibles","mensual_2026":588.48,"mensual_2027":700.0,"pct":19.0},{"concepto":"Internet","mensual_2026":660.0,"mensual_2027":660.0,"pct":0.0},{"concepto":"CFE y agua","mensual_2026":83.82,"mensual_2027":150.0,"pct":79.0},{"concepto":"App de administración","mensual_2026":0,"mensual_2027":166.5,"pct":null,"nuevo":true,"nota":"$999 en noviembre y diciembre"}],"total_2026":52068.57,"total_2027":50325.67,"pct_total":-3.3,"anual_2027":603908,"cuota_sin_mora":1623,"mora_pct":5,"cuota_con_mora":1710,"aumento_mora":87,"fondo":100,"porton":11550,"luminarias":12027,"no_recurrentes":23577,"extra_por_casa_aprox":800,"ahorro_fondo_aprox":11800,"casas_en_cobranza":1,"casas_adelantadas":4,"casas_diciembre":26,"cuenta":{"banco":"HSBC","titular":"Sara Alejandra Ruiz Aguilera","numero":"6450053826","clabe":"021910064500538268","clabe_grupos":"0219 1006 4500 5382 68"},"deuda_proveedores_piso":200000,"cuota_estatutos":1000,"supuesto_vigilancia_pct":10,"aviso_asamblea_dias":5,"multa_tope":5000,"por_cobrar":35069,"notario_reserva":14000,"asamblea_fecha":"sábado 5 de diciembre","aviso_asamblea_limite":"30 de noviembre","app_mensual":999,"app_meses_2027":2,"app_anual_2027":1998,"cuota_total":1810,"pct_vs_hoy":25.1,"escena_barra":[1447,1623,1710,1810]}</script>
-<script>
-(() => {
-  const root = document.documentElement;
-  root.classList.add('js');
-  const C = JSON.parse(document.getElementById('cifras').textContent);
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const esTel = () => matchMedia('(max-width: 899px)').matches;
-
-  /* Cifras: todo sale del bloque #cifras; las claves que empiezan con _ no se muestran */
-  const leer = ruta => ruta.startsWith('_') ? undefined : ruta.split('.').reduce((o, k) => {
-    if (o == null) return undefined;
-    if (k.startsWith('@') && Array.isArray(o)) return o.find(x => x && x.concepto === k.slice(1));
-    return o[k];
-  }, C);
-  const MENOS = '−';
-  const n0 = v => Math.abs(v).toLocaleString('es-MX', { maximumFractionDigits: 0 });
-  const n2 = v => Math.abs(v).toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const n1 = v => Math.abs(v).toLocaleString('es-MX', { maximumFractionDigits: 1 });
-  const FMT = {
-    dinero: v => (v < 0 ? MENOS : '') + '$' + n0(v),
-    signo: v => (v < 0 ? MENOS : '+') + '$' + n0(v),
-    signo2: v => (v < 0 ? MENOS : '+') + '$' + n2(v),
-    pct: v => (v > 0 ? '+' : v < 0 ? MENOS : '') + n1(v) + ' %',
-    pctsimple: v => n1(v) + ' %',
-    monto: v => '$' + n0(v),
-    num: v => n0(v),
-    texto: v => String(v)
-  };
-  const poner = (el, ruta, fmt) => {
-    const v = leer(ruta);
-    if (v === undefined && el.hasAttribute('data-respaldo')) return;
-    el.textContent = v === undefined ? '[falta cifra]' : FMT[fmt || 'dinero'](v);
-  };
-  const pintarCifras = (ambito = document) => ambito.querySelectorAll('[data-cifra]').forEach(el => poner(el, el.dataset.cifra, el.dataset.fmt));
-
-  /* Lámina 11: tabla de cierre, fila por fila desde cierre_2026 */
-  const cuerpoCierre = document.querySelector('#tabla-cierre tbody');
-  (C.cierre_2026 || []).forEach((r, i) => {
-    const tr = document.createElement('tr');
-    const rotulo = /^proto/i.test(r.concepto) ? '<td>Registrar el acta de la Asamblea ante notario</td>' : `<td data-cifra="cierre_2026.${i}.concepto" data-fmt="texto"></td>`;
-    tr.innerHTML = `${rotulo}<td class="m ${r.monto < 0 ? 'neg' : 'pos'}" data-cifra="cierre_2026.${i}.monto" data-fmt="signo2"></td>`;
-    cuerpoCierre.appendChild(tr);
-  });
-
-  /* Lámina 16: conceptos en el orden del guion; administración e internet van juntos */
-  const orden = [['Vigilancia'], ['Basura'], ['Jardinería'], ['Limpieza'], ['Mantenimiento'], ['Administración', 'Internet'], ['Consumibles'], ['CFE y agua'], ['App de administración']];
-  const conceptos = C.conceptos_2027 || [];
-  const flechas = {
-    sube: '<svg class="flecha" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3"/><path d="m3.5 7.5 4.5-4.5 4.5 4.5"/></svg>',
-    baja: '<svg class="flecha" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10"/><path d="m3.5 8.5 4.5 4.5 4.5-4.5"/></svg>',
-    igual: '<svg class="flecha" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10"/></svg>'
-  };
-  const cuerpoConc = document.querySelector('#tabla-conceptos tbody');
-  orden.forEach(grupo => {
-    const idx = grupo.map(nom => conceptos.findIndex(c => c.concepto === nom));
-    if (idx.some(i => i < 0)) return;
-    const c0 = conceptos[idx[0]];
-    if (c0.nuevo) {
-      const trN = document.createElement('tr');
-      trN.innerHTML = `<td>${c0.concepto} (nuevo)</td><td class="m igual nota-c" data-cifra="conceptos_2027.${idx[0]}.nota" data-fmt="texto"></td>`;
-      cuerpoConc.appendChild(trN);
-      return;
-    }
-    const pcts = idx.map(i => conceptos[i].pct);
-    const mismo = pcts.every(p => p === pcts[0]);
-    const etiqueta = grupo.length > 1 ? grupo[0] + ' e ' + grupo.slice(1).join(', ').toLowerCase() : grupo[0];
-    const p = mismo ? pcts[0] : null;
-    const tipo = p > 0 ? 'sube' : p < 0 ? 'baja' : 'igual';
-    const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${etiqueta}</td><td class="m ${tipo}">${flechas[tipo]}<span data-cifra="conceptos_2027.${idx[0]}.pct" data-fmt="pct"></span></td>`;
-    cuerpoConc.appendChild(tr);
-  });
-
-  pintarCifras();
-
-  /* Láminas 6 y 8: barras proporcionales, cada grupo contra su propio máximo */
-  document.querySelectorAll('.compara').forEach(g => {
-    const els = [...g.querySelectorAll('[data-ancho]')];
-    const max = Math.max(...els.map(el => leer(el.dataset.ancho) || 0)) || 1;
-    els.forEach(el => el.style.setProperty('--w', ((leer(el.dataset.ancho) || 0) / max * 100).toFixed(2) + '%'));
-  });
-
-  /* Lámina 4: meses de servicio de Sana, pagados y debidos, con el atraso del pago */
-  const caja = document.getElementById('grafica');
-  const NS = 'http://www.w3.org/2000/svg';
-  const nodo = (tag, at, padre) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); padre && padre.appendChild(e); return e; };
-  const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-  const MES_C = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-  const mesTxt = t => { const r = /([a-zé]+) de (\d{4})/i.exec(String(t || '')); return r ? +r[2] * 12 + MESES.indexOf(r[1].toLowerCase()) : NaN; };
-  const corto = n => MES_C[n % 12] + ' ' + Math.floor(n / 12);
-  const dibujar = () => {
-    const ultimo = mesTxt(leer('ultimo_mes_pagado'));
-    const desde = mesTxt(leer('deuda_desde')), hasta = mesTxt(leer('deuda_hasta'));
-    const pagoEn = mesTxt(leer('atraso_ejemplo.pagado_en')), servicio = mesTxt(leer('atraso_ejemplo.servicio'));
-    if ([ultimo, desde, hasta].some(Number.isNaN)) return;
-    const ini = Math.floor(Math.min(ultimo, servicio || ultimo) / 12) * 12 - 12;
-    const fin = Math.max(hasta, pagoEn || hasta) + 3;
-    const W = Math.max(280, caja.clientWidth);
-    const m = { l: 4, r: 4 };
-    const pw = W - m.l - m.r;
-    const cw = pw / (fin - ini);
-    const x = n => m.l + (n - ini) * cw;
-    const yArco = 52, yBanda = 104, hb = 40, yEje = yBanda + hb + 22, H = yEje + 44;
-    const svg = nodo('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img' });
-    nodo('title', {}, svg).textContent = `Pagado hasta ${leer('ultimo_mes_pagado')}. Se deben ${FMT.num(leer('meses_sin_pago_total'))} meses, de ${leer('deuda_desde')} a ${leer('deuda_hasta')}.`;
-
-    /* Banda: pagado, luego un cuadro por cada mes que se debe */
-    nodo('rect', { class: 'b-pagado', x: x(ini), y: yBanda, width: x(ultimo + 1) - x(ini) - 1.5, height: hb, rx: 3 }, svg);
-    for (let n = desde; n <= hasta; n++) nodo('rect', { class: 'b-debe', x: x(n) + .75, y: yBanda, width: Math.max(1, cw - 1.5), height: hb, rx: 1.5 }, svg);
-    nodo('text', { class: 't-banda', x: x(ini) + 10, y: yBanda + hb / 2 + 5 }, svg).textContent = 'Pagado';
-    nodo('text', { class: 't-debe', x: (x(desde) + x(hasta + 1)) / 2, y: yBanda + hb + 17, 'text-anchor': 'middle' }, svg).textContent = `Se deben ${FMT.num(leer('meses_sin_pago_total'))} meses`;
-
-    /* Años */
-    for (let a = Math.ceil(ini / 12); a * 12 <= fin; a++) {
-      const xa = x(a * 12);
-      if (xa < m.l + 16 || xa > W - m.r - 16) continue;
-      nodo('line', { class: 'rej', x1: xa, x2: xa, y1: yEje + 4, y2: yEje + 10 }, svg);
-      nodo('text', { x: xa, y: yEje + 26, 'text-anchor': 'middle' }, svg).textContent = a;
-    }
-    nodo('line', { class: 'rej', x1: m.l, x2: W - m.r, y1: yEje + 4, y2: yEje + 4 }, svg);
-
-    /* El atraso: en julio de 2026 se pagaba septiembre de 2024 */
-    if (!Number.isNaN(pagoEn) && !Number.isNaN(servicio)) {
-      const xp = x(pagoEn + .5), xs = x(servicio + .5);
-      nodo('path', { class: 'arco', d: `M${xp},${yBanda - 6} C${xp},${yArco - 8} ${xs},${yArco - 8} ${xs},${yBanda - 10}` }, svg);
-      nodo('path', { class: 'arco-punta', d: `M${xs - 5},${yBanda - 16} L${xs},${yBanda - 8} L${xs + 5},${yBanda - 16}` }, svg);
-      nodo('circle', { class: 'arco-ini', cx: xp, cy: yBanda - 6, r: 3.5 }, svg);
-      const t = nodo('text', { class: 't-nota', x: (xp + xs) / 2, y: 16, 'text-anchor': 'middle' }, svg);
-      [`En ${corto(pagoEn)} se pagaba`, `el servicio de ${corto(servicio)}`].forEach((l, k) => nodo('tspan', { x: (xp + xs) / 2, dy: k ? 16 : 0 }, t).textContent = l);
-    }
-    caja.replaceChildren(svg);
-  };
-  dibujar();
-  let ancho = caja.clientWidth;
-  new ResizeObserver(() => { if (caja.clientWidth !== ancho) { ancho = caja.clientWidth; dibujar(); } }).observe(caja);
-
-  /* Cabecera: parte y lámina en curso */
-  const PARTES = { d: ['', 'Dónde estamos'], qf: ['', 'Qué falló'], ad: ['La propuesta', 'La Administración'], 1: ['Problema 1 de 3', 'La basura'], 2: ['Problema 2 de 3', 'La vigilancia y la cuota'], 3: ['Problema 3 de 3', 'La cobranza'], pa: ['La propuesta', 'Cuatro acciones'], pe: ['La propuesta', 'La cuota extraordinaria'], pc: ['La propuesta', 'La cuota 2027'], h: ['', 'Lo que hay que hacer'], p: ['', 'En 2027'], 4: ['', 'Qué sigue'], f: ['', 'Preguntas'] };
-  const cab = document.getElementById('cabecera');
-  const cabParte = document.getElementById('cab-parte');
-  const cabN = document.getElementById('cab-n'), cabT = document.getElementById('cab-t'), cabLam = document.getElementById('cab-lam');
-  document.getElementById('cab-total').textContent = 'de ' + document.querySelectorAll('[data-lamina]').length;
-  let parteActual = null;
-  const marcar = el => {
-    const lam = +el.dataset.lamina, parte = el.dataset.parte;
-    cab.classList.toggle('oculta', lam === 1);
-    cabLam.textContent = lam;
-    if (parte !== parteActual && PARTES[parte]) {
-      parteActual = parte;
-      cabN.textContent = PARTES[parte][0];
-      cabN.hidden = !PARTES[parte][0];
-      cabT.textContent = PARTES[parte][1];
-      if (!reduce) { cabParte.classList.remove('cambia'); void cabParte.offsetWidth; cabParte.classList.add('cambia'); }
-    }
-  };
-  const ioLam = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) marcar(e.target); }), { rootMargin: '-50% 0px -50% 0px' });
-  document.querySelectorAll('[data-lamina]').forEach(el => ioLam.observe(el));
-
-  /* La propuesta, cuota 2027: escena fija; un solo lugar decide qué se ve en cada paso */
-  const escena = document.getElementById('escena');
-  const barra = (C.escena_barra || []).slice();
-  const maxBarra = barra[barra.length - 1] || 1;
-  const segs = [...document.querySelectorAll('#carril .seg')];
-  const claves = [...document.querySelectorAll('#claves li')];
-  const valor = document.getElementById('lectura-valor');
-  const que = document.getElementById('lectura-que');
-  document.getElementById('carril').style.setProperty('--hoy', ((barra[0] || 0) / maxBarra * 100).toFixed(2) + '%');
-  const pasos = [...document.querySelectorAll('.paso')];
-  let actual = null;
-  const activar = paso => {
-    if (paso === actual) return;
-    actual = paso;
-    const nivel = +paso.dataset.nivel;
-    segs.forEach((sg, i) => {
-      const tramo = i <= nivel ? (barra[i] - (i ? barra[i - 1] : 0)) : 0;
-      sg.style.setProperty('--w', (tramo / maxBarra * 100).toFixed(3) + '%');
-    });
-    claves.forEach((li, i) => { li.hidden = i > nivel; });
-    valor.textContent = FMT.dinero(barra[nivel]);
-    que.textContent = paso.dataset.que || '';
-    escena.classList.toggle('es-cierre', paso.hasAttribute('data-cierre'));
-    pasos.forEach(p => p.classList.toggle('activo', p === paso));
-  };
-  activar(pasos[0]);
-  let ioPasos;
-  const observar = () => {
-    ioPasos && ioPasos.disconnect();
-    ioPasos = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) activar(e.target); }), { rootMargin: esTel() ? '-62% 0px -37% 0px' : '-50% 0px -49% 0px' });
-    pasos.forEach(p => ioPasos.observe(p));
-  };
-  observar();
-  matchMedia('(max-width: 899px)').addEventListener('change', observar);
-
-  /* ?ir=N abre la lámina N (1 a 26; de 17 a 22 abre el paso de la escena). También ?ir=<id> */
-  const ir = new URLSearchParams(location.search).get('ir');
-  if (ir) {
-    const t = document.querySelector(`[data-lamina="${CSS.escape(ir)}"]`) || document.getElementById(ir);
-    if (t) {
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-      const go = () => {
-        const top = t.getBoundingClientRect().top + scrollY;
-        let yy = top;
-        if (t.classList.contains('paso')) {
-          yy = esTel() ? top - escena.offsetHeight + 4 : top + t.offsetHeight * .5 - innerHeight * .5;
-          activar(t);
-        }
-        window.scrollTo({ top: Math.max(0, yy), behavior: 'instant' });
-        marcar(t);
-      };
-      (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(go, 60));
-    }
-  }
-})();
-</script>
-</body>
-</html>
+@media(min-width:900px){#pendiente .supuestos li{padding-block:8px}#preguntas .faq summary{padding-block:8px;min-height:0}#basura .ruta{gap:10px}}
+@media (max-width:600px){#sobra .tabla{font-size:.875rem}#sobra .tabla th,#sobra .tabla td{font-size:.875rem!important;padding-left:6px;padding-right:0}#sobra .tabla :is(th,td):first-child{padding-left:0}}
+.bolsas{display:grid;gap:16px}.bolsa{background:var(--superficie);border-radius:var(--r-tarjeta);box-shadow:var(--sombra);padding:22px;display:grid;gap:8px;align-content:start}
+.bolsa h3{font-size:1.1875rem;line-height:1.25;letter-spacing:-.01em}.b-monto{font-weight:800;font-size:2.25rem;line-height:1;letter-spacing:-.03em;margin:0!important}.b-monto small{display:block;font-size:.9375rem;font-weight:400;letter-spacing:0;color:var(--gris);margin-top:6px;line-height:1.3}
+.b-de{margin:6px 0 0!important;padding-top:12px;border-top:1px solid var(--linea);line-height:1.35}.b-de span{display:block;font-size:.875rem;color:var(--gris)}.b-de b{color:var(--azul-texto);font-weight:800}
+@media(min-width:900px){.bolsas{grid-template-columns:repeat(3,minmax(0,1fr))}.bolsa{grid-row:span 4;grid-template-rows:subgrid}}
+.tabla.bien tfoot .m{color:var(--ok)}.tabla.neutra tfoot .m{color:var(--tinta)}.tabla.texto .m{white-space:normal;text-align:left;font-weight:400}.tabla.texto td:first-child{font-weight:600}
+.malo{color:#9F1239}#cuota-mes .tabla td{padding-block:5px}#cuota-mes .tabla tbody tr:nth-child(9) td{border-top:2px solid var(--tinta);background:var(--linea)}@media(min-width:900px){#cuota-mes .tabla td{padding-block:2.5px!important}#cuota-mes .tabla tfoot td{padding-block:5px!important}#cuota-mes .nota{margin-top:10px}#decidir .ruta{gap:8px}#decidir .firma{margin-top:10px}}@media(max-width:600px){#cuota-mes .tabla,#cuota-mes .tabla :is(td,th){font-size:.8125rem!important}#cuota-mes .tabla .m{padding-left:6px;white-space:normal}}.dos .tabla{margin-top:6px}.dos{align-items:start!important}.rueda{overflow-x:auto;max-width:100%}
+#proyeccion .tabla{font-size:.8125rem}#proyeccion .tabla .m{padding-left:7px}#proyeccion .tabla tfoot td,#proyeccion .tabla tfoot .m{font-size:.875rem}@media(min-width:900px){#proyeccion .tabla{font-size:1.0625rem}#proyeccion .tabla tfoot td,#proyeccion .tabla tfoot .m{font-size:1.1875rem}}
+.ruta .hecho .parada{background:var(--ok-relleno);border-color:var(--ok-relleno);color:#fff}.ruta p b{color:var(--tinta);font-weight:600}
+.desg{display:grid;gap:13px}.desg li{display:grid;grid-template-columns:1fr auto;gap:5px 14px;align-items:baseline}.desg b{font-weight:800}.d-b{grid-column:1/-1;height:10px;border-radius:4px;background:var(--linea);order:3}.d-b i{display:block;height:100%;border-radius:4px;background:var(--azul)}.desg li:last-child .d-b i{background:var(--ok-relleno)}
+.claves-g{display:flex;flex-wrap:wrap;gap:6px 22px;margin:16px 0 20px;font-size:.9375rem}.claves-g li{display:flex;gap:8px;align-items:center}.claves-g i{width:12px;height:12px;border-radius:3px;flex:none}.claves-g .si{background:var(--azul)}.claves-g .no{background:var(--peligro-relleno)}
+.g{display:block;width:100%;max-width:32rem;height:auto}.g text{font-family:var(--letra);fill:var(--tinta)}.g-si{fill:var(--azul)}.g-no{fill:var(--peligro-relleno)}.g-l{stroke:var(--tinta);stroke-width:1.5}.g-t{font-size:12px;font-weight:600}.g .g-r{fill:var(--peligro)}.g-m{font-size:13px;font-weight:600}
+.acc{display:grid;gap:0}.acc li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linea)}.acc-n{width:30px;height:30px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9375rem}.acc h3{font-size:1.0625rem;line-height:1.25}.acc p{margin:2px 0 0!important;font-size:.9375rem;line-height:1.35;color:var(--gris);max-width:none}.acc b{font-weight:800;font-size:1.1875rem;text-align:right;letter-spacing:-.02em}.acc small{display:block;font-size:.8125rem;font-weight:400;color:var(--gris);letter-spacing:0}
+#casas .tabla .m:last-child{font-weight:800}@media(max-width:600px){#casas .tabla{font-size:.875rem}#casas .tabla th,#casas .tabla td{font-size:.875rem!important;padding-left:6px;padding-right:0}#casas .tabla :is(th,td):first-child{padding-left:0}}@media(min-width:900px){.acc li{padding:9px 0}.acc b{font-size:1.5rem}#casas .tabla td,#casas .tabla th{padding:8px 0}}
+.calc{display:grid;gap:22px}.calc-p{display:grid;gap:20px;align-content:start}.calc fieldset{border:0;margin:0;padding:0;min-width:0}.calc legend{padding:0;margin-bottom:10px;font-weight:700;font-size:1.0625rem;line-height:1.3}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.ops label{position:relative;cursor:pointer}.ops input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.ops span{display:flex;align-items:center;min-height:46px;padding:8px 16px;border:1.5px solid #8A94A6;border-radius:10px;background:var(--superficie);font-weight:600;line-height:1.25}
+.ops input:hover+span{border-color:var(--azul)}.ops input:checked+span{background:var(--azul);border-color:var(--azul);color:#fff}.ops input:focus-visible+span{outline:3px solid var(--azul);outline-offset:3px}
+.recibo{background:var(--superficie);border-radius:var(--r-tarjeta);box-shadow:var(--sombra);padding:22px}.recibo p{margin:0!important;max-width:none}.recibo .r-t{font-size:.875rem;font-weight:600;color:var(--gris)}.r-f+.r-t{margin-top:18px!important}.r-f,.r-total{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.r-f{padding:8px 0;border-bottom:1px solid var(--linea)}.r-f b{font-weight:600;white-space:nowrap}.r-f b.ok{color:var(--ok)}
+.recibo .r-total{margin-top:16px!important;font-weight:700}.r-total b{font-weight:800;font-size:2.25rem;line-height:1.1;letter-spacing:-.03em;color:var(--azul-texto)}.r-f small{display:block;font-size:.875rem;color:var(--gris);line-height:1.3}.recibo .nota{margin-top:10px!important;min-height:4.6em}.calc-n{margin:0!important}.calc + .remate{margin-top:20px}
+@media(min-width:900px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 40px;align-items:start;grid-template-rows:auto auto 1fr}.recibo{grid-column:2;grid-row:1/4;padding:16px 22px}.recibo .nota{min-height:3.1em}}
+.prueba{margin:18px 0 10px}.prueba .rueda{border:1px solid var(--linea);border-radius:var(--r-tarjeta);background:#fff}.prueba img{display:block;width:100%;height:auto}.prueba figcaption{font-size:.875rem;color:var(--gris);margin-top:8px}
+@media(max-width:699px){.prueba img{width:720px;max-width:none}}@media(min-width:700px){.pista{display:none}}.tres{display:grid;gap:12px;margin:18px 0}.tres li{display:flex;justify-content:space-between;align-items:baseline;gap:14px}.tres span{color:var(--gris)}.tres b{font-weight:800;font-size:1.375rem;letter-spacing:-.02em}.tres .ok b{color:var(--ok)}
+@media(min-width:900px){.fila-prueba{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center;margin:14px 0}.prueba{margin:0}.tres{margin:0;gap:20px}.tres li{display:grid;gap:2px}.tres b{font-size:1.875rem}#basura-tarifa h2{margin-bottom:.35em}#basura-tarifa .lead,#basura-tarifa .remate{max-width:none;margin-top:0;margin-bottom:0}}
+.chev-v{transition:opacity .2s}
+.nota.ancha{max-width:none}
+.cmp td,.cmp th{vertical-align:top;text-align:left!important;white-space:normal!important;padding:9px 12px!important}.cmp th{font-size:1rem!important;color:var(--tinta)!important;font-weight:700}.cmp td:first-child,.cmp th:first-child{padding-left:0!important;color:var(--gris);width:22%}.cmp td:not(:first-child){font-weight:700}.cmp .si{background:color-mix(in srgb,var(--azul) 8%,transparent)}.cmp tfoot td{font-weight:800!important;font-size:1.25rem}.cmp tfoot td:first-child{font-size:1rem}.cmp tfoot td.si{color:var(--ok)}.cmp small{font-weight:400;line-height:1.3}@media(max-width:600px){.cmp td,.cmp th{padding:8px 7px!important;font-size:.875rem!important}.cmp small{font-size:.8125rem}}@media(min-width:900px){#acuerdos .remate{margin-top:16px}#decidir .ruta{gap:8px}#decidir .placa{margin-top:10px;padding-block:12px}#decidir .ruta p{margin-top:0}#cuota-mes .etq{margin-top:0}}
+.b-lema{margin:0 0 12px!important;color:var(--gris);line-height:1.3}.b-lema b{color:var(--tinta);font-weight:700}.b-txt{margin:0!important;font-size:1.0625rem;line-height:1.45}#plan .bolsa h3{font-size:1.5rem}
+.et{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 8px;border-radius:6px;background:var(--linea);color:var(--tinta);font-size:.75rem;font-weight:600;letter-spacing:0;white-space:nowrap}@media(min-width:900px){#plan .bolsas{grid-template-columns:repeat(2,minmax(0,1fr))}#decidir .ruta{gap:12px}}
+.sit-t{font-size:1.1875rem;margin:0 0 14px}@media(min-width:900px){#situacion .sit-t{margin-top:0}}
+.tabla small{display:block;font-size:.875rem;color:var(--gris);font-weight:400}.compara{margin-bottom:24px}.lead + .ruta,.lead + .tabla{margin-top:24px}main .lamina{grid-template-columns:minmax(0,1fr)}.dos>*{min-width:0}
+@media(min-width:900px){main .lamina{padding-top:calc(var(--cab) + 20px);padding-bottom:32px}.lamina h2{font-size:2.3rem;margin-bottom:.5em}.g{max-width:29rem}#calendario .ruta{gap:12px}#cuota-mes .tabla td,#cuota-mes .tabla th{padding:8px 0}.lamina .cifra{font-size:4.2rem}#proyeccion .tabla td{padding:8px 0}}
+.p1,.p2{transition:opacity .4s ease,transform .4s ease}tr .p1,tr .p2{display:inline-block}.paso0 .p1,.paso0 .p2,.paso1 .p2{opacity:0;visibility:hidden;transform:translateY(6px);transition:none}
+.paso1 tbody .p1{transition-delay:calc(var(--i)*110ms)}.paso2 tbody .p2{transition-delay:calc((var(--i) - 8)*350ms)}.paso2 tfoot .p2,.paso2 h2 .p2{transition-delay:1.3s}
+.pie-cuota{display:grid;margin-top:12px}.pie-cuota>*{grid-area:1/1}.sigue{display:none;align-self:center;justify-self:center;font:inherit;font-weight:700;color:#fff;background:var(--tinta);border:0;border-radius:10px;padding:12px 22px;min-height:44px;cursor:pointer}.sigue:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}.paso0 .sigue,.paso1 .sigue{display:block}
+.suma{display:flex;justify-content:center;align-items:flex-start;gap:8px 26px;margin:0;text-align:center}.suma span{display:grid;gap:2px}.suma b{font-size:1.7rem;line-height:1.1}.suma i{font-style:normal;font-size:1.5rem;line-height:1.25;color:var(--gris)}.suma small{font-size:.875rem;line-height:1.35;color:var(--gris)}
+@media(max-width:600px){.suma{gap:6px}.suma b{font-size:1.2rem}.suma i{font-size:1.1rem}.suma small{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){.p1,.p2{transition:none!important;transform:none!important}}
+@media(min-width:900px){#cuota-mes{padding-top:calc(var(--cab) + 10px)!important;padding-bottom:12px!important}#cuota-mes h2{margin-bottom:.3em}.pie-cuota{margin-top:10px}}
+@media print{.p1,.p2{opacity:1!important;visibility:visible!important}.sigue{display:none!important}}
+@media print{.cabecera,.baja-ya{display:none}.lamina{min-height:0;break-after:page;border:0!important}}
+</style></head><body><a class="sr" href="#situacion">Ir al contenido</a>
+<header class="cabecera oculta" id="cabecera"><div class="placa"><span class="cab-nombre">Marenta</span><span class="cab-sep" aria-hidden="true"></span><span class="cab-parte"><span><span class="n" id="cab-n" hidden></span><span id="cab-t"></span></span></span><span class="cab-lam"><span id="cab-lam">1</span> <small>de 16</small></span></div></header>
+<main><section class="lamina" id="portada" data-n="" data-t="Portada"><div class="col">
+<div class="placa portada-placa"><span class="chico">Condominio</span><h1>Marenta</h1></div>
+<span class="portada-tema">Cómo nos ponemos al día y cómo no volvemos a atrasarnos</span>
+<div class="portada-pie"><b>Propuesta para platicar entre vecinos</b><span>Comité de Vigilancia Marenta · 16 de diciembre de 2026</span></div>
+<a class="baja-ya" href="#situacion"><span>Desliza para leer</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m6 13 6 6 6-6"/></svg></a></div></section>
+<section class="lamina" id="situacion" data-n="" data-t="La situación"><div class="col ancho"><h2>La situación: gastábamos más de lo que entraba</h2>
+<div class="dos"><div><div class="compara"><div class="renglon"><div class="rotulo"><span>Lo que costó cada mes en 2026</span><span>$52,261</span></div><div class="barra"><i style="--w:100%"></i></div></div>
+<div class="renglon nuevo"><div class="rotulo"><span>Lo que entró cada mes</span><span>$44,951</span></div><div class="barra con-hueco"><i style="--w:86.0%"></i><b class="hueco-barra"></b></div></div></div>
+<p class="lead"><strong>Faltaban $7,310 cada mes.</strong></p><p class="nota">Promedio de enero a noviembre. Aunque todos pagaran a tiempo, 31 cuotas de $1,447 son $44,857: tampoco alcanzaba.</p></div>
+<div><h3 class="sit-t">Cómo llegamos aquí</h3>
+<ol class="ruta numerada sit"><li><span class="parada">1</span><div><h3>La cuota no alcanzaba, y de ahí salió todo</h3><p>También los imprevistos, como el motor del portón y las luminarias: $23,577 en 2026.</p></div></li>
+<li><span class="parada">2</span><div><h3>No todos pagamos a tiempo</h3><p>En promedio, 4 de las 31 casas cerraban el mes con alguna cuota atrasada.</p></div></li>
+<li><span class="parada">3</span><div><h3>Se les quedó a deber a los proveedores</h3><p>Sin fondos suficientes, la Administración fue atrasando sus pagos, y la deuda se acumuló.</p></div></li></ol></div></div>
+<p class="remate">Hoy estamos en riesgo de quedarnos sin servicios. Sana, la empresa de la basura, ya nos suspendió este año.</p></div></section>
+<section class="lamina" id="plan" data-n="" data-t="La solución"><div class="col ancho"><h2>La solución: ponernos al corriente y que no vuelva a pasar</h2>
+<ol class="bolsas"><li class="bolsa"><span class="escudo">1</span><h3>Ponernos al corriente</h3><div><p class="b-lema">Con una <b>cuota extraordinaria</b></p><p class="b-monto">$94,875<small>es lo que falta pagar: $39,215 de basura atrasada y $55,660 de vigilancia de noviembre y diciembre</small></p></div><p class="b-de"><span>Cuándo se paga</span><b>Una sola vez.</b> El resto se cubre con las cuotas de mantenimiento atrasadas.</p></li>
+<li class="bolsa"><span class="escudo">2</span><h3>Que no vuelva a pasar</h3><div><p class="b-lema">Con una <b>cuota ordinaria</b> que alcance en 2027</p><p class="b-txt">La de hoy no cubre los gastos. La nueva se calcula con lo que de verdad costará cada mes: vigilancia, basura, jardinería, limpieza, administración y un fondo para imprevistos.</p></div><p class="b-de"><span>Cuándo se paga</span><b>Cada mes,</b> desde enero.</p></li></ol>
+<p class="remate">Lo legal queda para una segunda etapa. Hoy no se cobra.</p></div></section>
+<section class="lamina" id="basura" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col"><h2>Basura: la deuda bajó casi a la mitad</h2>
+<p class="lead">Sana es la empresa de la basura. Este año suspendió el servicio porque se le debía desde febrero de 2025.</p>
+<div class="compara"><div class="renglon"><div class="rotulo"><span>Lo que se debía</span><span>$151,800</span></div><div class="barra"><i style="--w:100%"></i></div></div>
+<div class="renglon nuevo"><div class="rotulo"><span>Lo que se negoció pagar</span><span>$81,995</span></div><div class="barra"><i style="--w:54.0%"></i></div></div></div>
+<p class="remate">Equivale a que cada mes atrasado bajara de $6,900 a $3,565.</p></div></section>
+<section class="lamina" id="acuerdos" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col ancho"><h2>Basura: hay dos acuerdos sobre la mesa</h2>
+<div class="rueda"><table class="tabla cmp"><thead><tr><th scope="col"></th><th scope="col" class="si">El de la Administración<small>7 de diciembre</small></th><th scope="col">El que gestionó un vecino<small>9 de diciembre</small></th></tr></thead><tbody>
+<tr><td>Deuda por pagar</td><td class="si">$81,995</td><td>$81,995<small>reconoce $151,800 y aplica un descuento</small></td></tr>
+<tr><td>De eso, falta pagar</td><td class="si">$39,215<small>el 15 de enero</small></td><td>$39,215<small>$21,390 el 15 de enero y $17,825 el 15 de febrero</small></td></tr>
+<tr><td>La deuda cubre hasta</td><td class="si">Diciembre de 2026</td><td>Noviembre de 2026</td></tr>
+<tr><td>Basura de enero a marzo</td><td class="si">$10,695<small>no viene en el acuerdo; Sana escribió $3,565 al mes</small></td><td>$20,700<small>viene en el acuerdo; equivale a $6,900 al mes</small></td></tr></tbody>
+<tfoot><tr><td>Deuda más enero a marzo</td><td class="si">$92,690<small>entre 31 casas: <b>$2,990</b></small></td><td>$102,695<small>entre 31 casas: <b>$3,313</b></small></td></tr></tfoot></table></div>
+<p class="remate">Proponemos el de la Administración: son $10,005 menos. A cambio, hay que pagar toda la deuda el 15 de enero.</p>
+<p class="nota ancha">Las copias que tenemos no están firmadas. El pago de $42,780 que ya se hizo es el primer pago de los dos.</p></div></section>
+<section class="lamina" id="basura-por-que" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col ancho"><h2>Basura: ¿por qué $3,313 por casa?</h2>
+<p class="lead" style="max-width:none">Es lo que se pidió el 10 de diciembre: lo que toca por casa con el acuerdo más caro, con la basura de enero a marzo incluida. Proponemos usarlo solo para la deuda, y <strong>lo que sobra queda a tu favor.</strong></p>
+<div class="dos"><div><table class="tabla bien"><tbody><tr><td>Costo real por casa<small>$81,995 entre 31 casas: 23 meses de $115</small></td><td class=m>$2,645</td></tr><tr><td>Adelanto<small>dinero tuyo, que queda a tu favor</small></td><td class=m>$668</td></tr></tbody><tfoot><tr><td>Tu aportación</td><td class=m>$3,313</td></tr></tfoot></table></div>
+<div><p>El adelanto permite pagarle a Sana a tiempo aunque algunas casas se atrasen o no paguen. <strong>Se te descuenta de tus últimas cuotas de 2027.</strong></p>
+<p>La basura de enero a marzo ya no va aquí: se paga con la cuota de cada mes.</p>
+</div></div>
+<p class="nota ancha sup-linea">Si pagan las 31 casas, quedan unos $20,700 a favor de quienes aportaron. La que no pague sigue debiendo su parte completa. Si ya aportaste $3,300 o más, no debes nada más de la basura atrasada.</p></div></section>
+<section class="lamina" id="basura-falta" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col ancho"><h2>Basura: lo que ya hicimos y lo que nos toca</h2><div class="dos"><div><p class="etq">Lo que ya hicimos</p>
+<table class="tabla bien"><tbody><tr><td>Aportaron 20 casas<small>12 completo y 8 una parte, como los $1,400 para empezar</small></td><td class=m>$52,070</td></tr><tr><td>Primer pago a Sana<small>12 de diciembre</small></td><td class=m>−$42,780</td></tr></tbody><tfoot><tr><td>Quedan, solo para la basura</td><td class=m>$9,290</td></tr></tfoot></table></div>
+<div><p class="etq">Lo que nos toca</p>
+<table class="tabla "><tbody><tr><td>Pago final a Sana<small>a más tardar el 15 de enero</small></td><td class=m>$39,215</td></tr><tr><td>Ya lo tenemos</td><td class=m>−$9,290</td></tr></tbody><tfoot><tr><td>Falta juntar</td><td class=m>$29,925</td></tr></tfoot></table></div></div>
+<p class="remate">18 casas deben $47,189 de su aportación. Para cumplir tienen que entrar casi 2 de cada 3 pesos, antes del 31 de diciembre.</p>
+<p class="nota">Si no pagamos completo en la fecha, Sana puede exigir todo de inmediato y suspender el servicio.</p></div></section>
+<section class="lamina" id="vig-nov" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col"><h2>Vigilancia: noviembre se paga con las cuotas atrasadas</h2>
+<table class="tabla bien"><tbody><tr><td>Mantenimiento en caja</td><td class=m>$4,341</td></tr><tr><td>22 cuotas atrasadas de $1,447<small>de octubre a diciembre, si se cobran todas</small></td><td class=m>$31,834</td></tr><tr><td>Vigilancia de noviembre<small>se debe ya</small></td><td class=m>−$27,830</td></tr></tbody><tfoot><tr><td>Quedan</td><td class=m>$8,345</td></tr></tfoot></table>
+<p class="remate">Pero para la vigilancia de diciembre, que son otros $27,830, ya no alcanza.</p>
+<p class="nota">De lo que queda, $4,233 son saldos a favor de casas que pagaron de más. El resto es para empezar enero.</p></div></section>
+<section class="lamina" id="extra" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col"><h2>Vigilancia: diciembre se paga con $1,120 por casa</h2>
+<table class="tabla bien"><tbody><tr><td>Costo real por casa<small>$27,830 entre 31 casas</small></td><td class=m>$898</td></tr><tr><td>Adelanto<small>dinero tuyo, que queda a tu favor</small></td><td class=m>$222</td></tr></tbody><tfoot><tr><td>Pagas una sola vez</td><td class=m>$1,120</td></tr></tfoot></table>
+<p class="lead sup-linea">Se paga a principios de enero. Por eso tu parte tiene que entrar <strong>antes del 31 de diciembre.</strong></p></div></section>
+<section class="lamina" id="sobra" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col"><h2>La cuota extraordinaria: $4,433 por casa, una sola vez</h2><div class="rueda"><table class="tabla bien"><thead><tr><th scope="col"></th><th scope="col" class=m>Pagas</th><th scope="col" class=m>Costo real</th><th scope="col" class=m>A tu favor</th></tr></thead><tbody><tr><td>Basura atrasada</td><td class=m>$3,313</td><td class=m>$2,645</td><td class=m>$668</td></tr><tr><td>Vigilancia de diciembre</td><td class=m>$1,120</td><td class=m>$898</td><td class=m>$222</td></tr></tbody><tfoot><tr><td>Total</td><td class=m>$4,433</td><td class=m>$3,543</td><td class=m>$890</td></tr></tfoot></table></div>
+<p class="lead sup-linea">Lo que adelantas es tuyo: si aportas completo, esos <strong>$890</strong> se descuentan de tus últimas cuotas de 2027.</p>
+<p class="nota sup-linea">Nadie paga la parte de otro: la casa que se atrase sigue debiendo la suya. Si ya aportaste para la basura, solo te falta el resto.</p></div></section>
+<section class="lamina" id="tu-casa" data-n="Parte 1" data-t="Cuota extraordinaria"><div class="col ancho"><h2>¿Cuánto me toca a mí?</h2><form class="calc" id="calc" data-ext="112000" data-favor="Al completar la cuota extraordinaria quedan $890 a tu favor, para tus últimas cuotas de 2027." autocomplete="off"><div class="calc-p">
+<fieldset><legend>¿Ya pagaste tu cuota de mantenimiento de diciembre?</legend><div class="ops"><label><input type="radio" name="cuota" value="0"><span>Sí, ya la pagué</span></label><label><input type="radio" name="cuota" value="144700"><span>Todavía no</span></label></div></fieldset>
+<fieldset><legend>¿Cuánto has aportado para la basura atrasada?</legend><div class="ops"><label><input type="radio" name="basura" value="331300"><span>Nada</span></label><label><input type="radio" name="basura" value="191300"><span>Los $1,400</span></label><label><input type="radio" name="basura" value="0"><span>$3,300 o más</span></label></div></fieldset></div>
+<div class="recibo" aria-live="polite"><p class="r-t">Mantenimiento</p><p class="r-f"><span>Cuota de diciembre<small>si la debes, de inmediato</small></span><b id="r-cuota">—</b></p>
+<p class="r-t">Cuota extraordinaria, una sola vez</p><p class="r-f"><span>Basura atrasada<small>antes del 31 de diciembre</small></span><b id="r-basura">—</b></p><p class="r-f"><span>Vigilancia de diciembre<small>antes del 31 de diciembre</small></span><b>$1,120</b></p>
+<p class="r-total"><span>Total</span><b id="r-total">—</b></p><p class="nota" id="r-nota">Toca una respuesta en cada pregunta.</p></div>
+<p class="nota calc-n">Si debes cuotas de meses anteriores, suma $1,447 por cada una. Si diste otra cantidad para la basura, te falta la diferencia.</p><p class="nota calc-n">Montos y fechas propuestos.</p></form></div></section>
+<section class="lamina" id="cuota-mes" data-n="Parte 2" data-t="Cuota ordinaria 2027"><div class="col ancho"><h2>De un déficit cada mes<span class="p2"> a cuentas que cuadran</span></h2><div class="rueda"><table class="tabla bien"><thead><tr><th scope="col">Promedio al mes; 2026, de enero a noviembre</th><th scope="col" class=m>2026</th><th scope="col" class=m><span class="p1">2027</span></th></tr></thead><tbody><tr><td>Vigilancia</td><td class=m>$27,368</td><td class=m><span class="p1">$31,450</span></td></tr><tr><td>Basura (Sana)</td><td class=m>$6,900</td><td class=m><span class="p1">$3,565</span></td></tr><tr><td>Jardinería</td><td class=m>$4,691</td><td class=m><span class="p1">$5,922</span></td></tr><tr><td>Administración</td><td class=m>$4,000</td><td class=m><span class="p1">$5,000</span></td></tr><tr><td>Limpieza</td><td class=m>$2,532</td><td class=m><span class="p1">$3,467</span></td></tr><tr><td>Mantenimiento</td><td class=m>$3,242</td><td class=m><span class="p1">$3,500</span></td></tr><tr><td>Consumibles, internet, luz, agua y app</td><td class=m>$1,385</td><td class=m><span class="p1">$1,677</span></td></tr><tr><td>Imprevistos</td><td class=m>$2,143</td><td class=m><span class="p1">del fondo</span></td></tr><tr><td><b>Lo que cuesta operar al mes</b></td><td class=m><b>$52,261</b></td><td class=m><span class="p1"><b>$54,581</b></span></td></tr><tr><td>Cuotas</td><td class=m>$44,951</td><td class=m><span class="p2">$58,900</span></td></tr><tr><td><span class="p2">Lo que no se logra cobrar, 5 %</span></td><td class=m><span class="p2">ya descontado</span></td><td class=m><span class="p2">−$2,945</span></td></tr></tbody><tfoot><tr><td>Resultado al mes</td><td class=m><span class="malo">−$7,310</span></td><td class=m><span class="p2">+$1,374</span></td></tr></tfoot></table></div>
+<div class="pie-cuota"><button type="button" class="sigue" id="sigue">Ver 2027</button>
+<p class="suma p2"><span><b>$1,900</b><small>para operar<br>31 casas: $58,900 al mes</small></span><i>+</i><span><b>$100</b><small>fondo de reserva, en cuenta aparte<br>31 casas: $3,100 al mes</small></span><i>=</i><span class="tot"><b>$2,000</b><small>cuota ordinaria<br>por casa, al mes</small></span></p></div></div></section>
+<section class="lamina" id="cuota" data-n="Parte 2" data-t="Cuota ordinaria 2027"><div class="col ancho"><div class="dos"><div><h2>La cuota ordinaria desde enero: $2,000</h2><p class="lead">Hoy pagamos $1,447. De los $2,000, $1,900 son para operar y $100 para el fondo de reserva. <strong>Son dos cuentas que no se mezclan.</strong></p>
+<p class="nota sup-linea">El fondo se aparta de cada pago y solo se usa si la Asamblea lo autoriza. Junta $35,340 al año. Los imprevistos de 2026 fueron $23,577.</p>
+<p class="nota sup-linea">Si Sana cobrara los $6,900 de antes, faltarían $1,961 cada mes. Por eso el precio debe quedar por escrito.</p></div><div><p class="etq">En qué se va, por casa al mes</p><ul class="desg"><li><span class="d-n">Vigilancia</span><span class="d-b"><i style="width:100.0%"></i></span><b>$1,068</b></li><li><span class="d-n">Basura (Sana)</span><span class="d-b"><i style="width:11.3%"></i></span><b>$121</b></li><li><span class="d-n">Jardinería</span><span class="d-b"><i style="width:18.8%"></i></span><b>$201</b></li><li><span class="d-n">Administración</span><span class="d-b"><i style="width:15.9%"></i></span><b>$170</b></li><li><span class="d-n">Limpieza</span><span class="d-b"><i style="width:11.0%"></i></span><b>$118</b></li><li><span class="d-n">Mantenimiento</span><span class="d-b"><i style="width:11.1%"></i></span><b>$119</b></li><li><span class="d-n">Consumibles, internet, luz y agua</span><span class="d-b"><i style="width:4.8%"></i></span><b>$51</b></li><li><span class="d-n">App de administración</span><span class="d-b"><i style="width:1.2%"></i></span><b>$6</b></li><li><span class="d-n">Margen para atrasos</span><span class="d-b"><i style="width:4.3%"></i></span><b>$46</b></li><li><span class="d-n">Fondo de reserva, en cuenta aparte</span><span class="d-b"><i style="width:9.4%"></i></span><b>$100</b></li></ul></div></div></div></section>
+<section class="lamina" id="acciones" data-n="" data-t="Qué sigue"><div class="col ancho"><h2>Seis pasos para ponernos al día</h2>
+<ol class="acc"><li><span class="acc-n">1</span><div><h3>Pagar las cuotas atrasadas y ponernos al día <span class="et">Ya</span></h3><p>Todas las casas al corriente en sus cuotas ordinarias, incluida la de diciembre. Con eso se paga la vigilancia de noviembre.</p></div></li><li><span class="acc-n">2</span><div><h3>Completar la aportación de la basura <span class="et">Antes del 31 de diciembre</span></h3><p>Con eso se termina de pagar la deuda con Sana, el 15 de enero.</p></div></li><li><span class="acc-n">3</span><div><h3>Pagar la cuota extraordinaria de vigilancia <span class="et">Antes del 31 de diciembre</span></h3><p>Con eso se paga la vigilancia de diciembre.</p></div></li><li><span class="acc-n">4</span><div><h3>Firmar el acuerdo de la Administración con Sana <span class="et">Antes del 15 de enero</span></h3><p>El nuevo precio mensual tiene que quedar escrito ahí.</p></div></li><li><span class="acc-n">5</span><div><h3>Empezar a pagar la nueva cuota ordinaria <span class="et">Desde enero</span></h3><p>Cubre lo que de verdad cuesta cada mes y evita que volvamos a deber.</p></div></li><li><span class="acc-n">6</span><div><h3>Cobrar a la casa que más debe <span class="et">Segunda etapa</span></h3><p>No está contado en las cuentas: lo que entre es adicional.</p></div></li></ol></div></section>
+<section class="lamina" id="decidir" data-n="" data-t="Qué sigue"><div class="col"><h2>Lo que necesitamos decidir juntos</h2><ol class="ruta numerada">
+<li><span class="parada">1</span><div><h3>Seguir el acuerdo de la Administración con Sana</h3><p>Con los $3,565 al mes de 2027 por escrito, antes de firmar.</p></div></li>
+<li><span class="parada">2</span><div><h3>La cuota extraordinaria de $4,433 por casa</h3><p>$3,313 solo para la deuda de la basura y $1,120 para la vigilancia de diciembre.</p></div></li>
+<li><span class="parada">3</span><div><h3>La cuota ordinaria de $2,000 al mes desde enero</h3><p>$1,900 para operar, $100 para el fondo, aparte, y multas a quien pague tarde.</p></div></li>
+<li><span class="parada">4</span><div><h3>Dónde se deposita y quién cuida el dinero</h3><p>Está por definirse.</p></div></li>
+<li><span class="parada">5</span><div><h3>Cotizar lo legal</h3><p>Para votarlo en la Asamblea de enero o febrero.</p></div></li></ol>
+<div class="placa firma"><b>Comité de Vigilancia Marenta</b><span>Es una propuesta: hoy la acordamos y la Asamblea, la junta formal de propietarios, la ratifica.</span></div></div></section>
+<section class="lamina" id="preguntas" data-n="" data-t="Qué sigue"><div class="col"><h2>Preguntas frecuentes</h2><div class="faqs"><details class="faq"><summary><span class="faq-n">1</span><span class="faq-q">¿Por qué tengo que pagar si yo estoy al corriente?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Porque la cuota no alcanzaba para pagar todo, aunque todos pagaran. Pagas tu parte de lo que se debe y un adelanto que se descuenta de tus últimas cuotas de 2027.</p></details><details class="faq"><summary><span class="faq-n">2</span><span class="faq-q">¿Estoy pagando por los que no pagan?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>No. Pagas tu parte y un adelanto que queda a tu favor. Se pide así porque no todas las casas pagan a tiempo, y la vigilancia y la basura no esperan. Con el adelanto alcanza aunque al principio solo paguen 25 casas. No se devuelve en efectivo: se te descuenta de tus últimas cuotas de 2027.</p></details><details class="faq"><summary><span class="faq-n">3</span><span class="faq-q">¿Qué pasa con las casas que no paguen?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Su adeudo no se borra: lo siguen debiendo a la privada y se les va a cobrar. También proponemos aplicar las multas de los Estatutos. La meta es recaudar lo de todo el condominio.</p></details><details class="faq"><summary><span class="faq-n">4</span><span class="faq-q">¿Por qué no seguimos el otro acuerdo con Sana, si da más plazo?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Porque sale más caro: de enero a marzo equivale a $6,900 al mes, $10,005 más que el precio que Sana escribió en su correo. Además, su texto llega a noviembre y deja fuera diciembre.</p></details><details class="faq"><summary><span class="faq-n">5</span><span class="faq-q">¿Me van a cobrar dos veces la basura de enero a marzo?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>No. Antes se dijo que los $3,313 incluían esos meses. Ahora la propuesta es que paguen solo la deuda, y que la basura de 2027 salga de la cuota mensual. El adelanto queda a tu favor.</p></details><details class="faq"><summary><span class="faq-n">6</span><span class="faq-q">¿Y si Sana no respeta los $3,565?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Con los $6,900 de antes, la cuota de $2,000 no alcanzaría: faltarían $1,961 cada mes. Por eso proponemos no firmar hasta que el precio esté por escrito.</p></details><details class="faq"><summary><span class="faq-n">7</span><span class="faq-q">¿Se puede bajar la cuota?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>No sin volver a deber. Con $1,900 faltarían $1,571 cada mes, aunque Sana respete los $3,565.</p></details><details class="faq"><summary><span class="faq-n">8</span><span class="faq-q">En noviembre se habló de una cuota de $1,810. ¿Por qué ahora $2,000?</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Aquel cálculo suponía costos más bajos: basura de $3,000 al mes, administración de $4,000 y un aumento menor de la vigilancia. La jardinería, la limpieza y el mantenimiento también van ahora con costos actualizados.</p></details><details class="faq"><summary><span class="faq-n">9</span><span class="faq-q">También se dijo que se debían $61,460 de vigilancia.</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path class="chev-v" d="M12 5v14"/></svg></summary><p>Es lo que se reportó en noviembre. Hoy la Administración informa que solo falta pagar noviembre. Por eso pedimos la confirmación por escrito de la empresa.</p></details></div></div></section></main><script>(()=>{const s=document.getElementById('cuota-mes'),b=document.getElementById('sigue');let p=0;
+s.querySelectorAll('tbody tr').forEach((r,i)=>r.style.setProperty('--i',i));
+const pon=()=>{[0,1,2].forEach(i=>s.classList.toggle('paso'+i,i===p));b.textContent=p?'Ver con qué cuota alcanza':'Ver 2027'};
+window.pasoCuota=d=>{const q=p+d;if(q<0||q>2)return false;p=q;pon();return true};b.addEventListener('click',()=>window.pasoCuota(1));pon()})();
+(()=>{const L=[...document.querySelectorAll('.lamina')],c=document.getElementById('cabecera'),n=document.getElementById('cab-n'),t=document.getElementById('cab-t'),k=document.getElementById('cab-lam');let a=0;
+const ver=()=>{const y=innerHeight*.45;let i=0;L.forEach((s,q)=>{if(s.getBoundingClientRect().top<=y)i=q});a=i;c.classList.toggle('oculta',i===0);n.hidden=!L[i].dataset.n;n.textContent=L[i].dataset.n;t.textContent=L[i].dataset.t;k.textContent=i+1};
+addEventListener('scroll',ver,{passive:true});addEventListener('resize',ver);ver();
+addEventListener('keydown',e=>{if(e.target.closest('input'))return;if(e.target.closest('summary,a')&&(e.key===' '||e.key==='Enter'))return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(!d)return;e.preventDefault();if(L[a].id==='cuota-mes'&&window.pasoCuota(d))return;L[Math.max(0,Math.min(L.length-1,a+d))].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})})();
+(()=>{const f=document.getElementById('calc'),$=i=>document.getElementById(i),p=c=>'$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+const pon=(i,v,ya)=>{const e=$(i);e.textContent=v===null?'—':v?p(v):ya;e.classList.toggle('ok',v===0)};
+const suma=()=>{const d=new FormData(f),g=k=>d.has(k)?+d.get(k):null,c=g('cuota'),b=g('basura'),si=c!==null&&b!==null;pon('r-cuota',c,'Pagada');pon('r-basura',b,'Completa');$('r-total').textContent=si?p(c+b+ +f.dataset.ext):'—';$('r-nota').textContent=si?f.dataset.favor:c===null&&b===null?'Toca una respuesta en cada pregunta.':'Falta una respuesta.'};
+f.addEventListener('change',suma);f.addEventListener('submit',e=>e.preventDefault());suma()})();</script></body></html>
